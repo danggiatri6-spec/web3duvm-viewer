@@ -20,6 +20,10 @@ pnpm typecheck
 pnpm build
 ```
 
+## Frontend development guide
+
+See [docs/FRONTEND_DEVELOPMENT.md](docs/FRONTEND_DEVELOPMENT.md) for architecture, API integration, 3D runtime standards, security boundaries, testing, and the development roadmap.
+
 ## Scope
 
 This repository owns the public-facing discovery experience and 3D viewer:
